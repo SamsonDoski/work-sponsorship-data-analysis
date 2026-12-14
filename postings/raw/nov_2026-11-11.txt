@@ -1,0 +1,21 @@
+URL: https://builtin.com/job/associate-software-engineer-pathway-june-2027/11189804
+CAPTURED: 2026-11-11
+SOURCE: Built In Houston, dev-engineering, entry-level filter, page 1
+EMPLOYER: NOV
+TITLE: Associate Software Engineer - Pathway
+LOCATION: Houston, TX
+WORK MODE: Hybrid
+
+WORK AUTHORIZATION LANGUAGE:
+(none found anywhere in the posting)
+
+IN SAMPLE: yes
+SCREEN CODE (codebook v1): 1   [2=excludes, 1=silent, 0=offers]
+SCREEN CODE (codebook v2): 0   [-1=excludes, 0=silent, +1=offers]
+EXCLUSION MECHANISM: none
+NOTES: VERIFIED against an independent aggregator (tealhq): silence is real, not a Built In artifact.
+
+----------------------------------------------------------------------
+PILOT CAPTURE ONLY. This is an extraction of the work authorization
+language plus metadata, NOT the verbatim full posting text. The real
+collection must capture complete text. This is one reason to automate it.

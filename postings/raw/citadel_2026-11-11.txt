@@ -1,0 +1,21 @@
+URL: https://builtin.com/job/software-engineer-university-graduate-us/10064246
+CAPTURED: 2026-11-11
+SOURCE: Built In Houston, dev-engineering, entry-level filter, page 1
+EMPLOYER: Citadel
+TITLE: Software Engineer - University Graduate (US)
+LOCATION: Miami FL primary; Houston TX among listed locations
+WORK MODE: In-office
+
+WORK AUTHORIZATION LANGUAGE:
+(none found anywhere in the posting)
+
+IN SAMPLE: yes
+SCREEN CODE (codebook v1): 1   [2=excludes, 1=silent, 0=offers]
+SCREEN CODE (codebook v2): 0   [-1=excludes, 0=silent, +1=offers]
+EXCLUSION MECHANISM: none
+NOTES: Houston is one of several listed locations; posting is Miami-first. Frame question: is this a Houston posting?
+
+----------------------------------------------------------------------
+PILOT CAPTURE ONLY. This is an extraction of the work authorization
+language plus metadata, NOT the verbatim full posting text. The real
+collection must capture complete text. This is one reason to automate it.

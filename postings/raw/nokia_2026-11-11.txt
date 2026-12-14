@@ -1,0 +1,21 @@
+URL: https://builtin.com/job/jr-software-developer/11188265
+CAPTURED: 2026-11-11
+SOURCE: Built In Houston, dev-engineering, entry-level filter, page 1
+EMPLOYER: Nokia
+TITLE: Jr. Software Developer
+LOCATION: United States
+WORK MODE: Remote or hybrid
+
+WORK AUTHORIZATION LANGUAGE:
+Due to NSA Requirements for this role, sponsorship will not be offered. Qualified candidates must be US Citizen or Greencard holder
+
+IN SAMPLE: yes
+SCREEN CODE (codebook v1): 2   [2=excludes, 1=silent, 0=offers]
+SCREEN CODE (codebook v2): -1   [-1=excludes, 0=silent, +1=offers]
+EXCLUSION MECHANISM: sponsorship
+NOTES: Cleanest code-2 in the pilot. Names sponsorship explicitly AND restricts to citizens/greencard.
+
+----------------------------------------------------------------------
+PILOT CAPTURE ONLY. This is an extraction of the work authorization
+language plus metadata, NOT the verbatim full posting text. The real
+collection must capture complete text. This is one reason to automate it.

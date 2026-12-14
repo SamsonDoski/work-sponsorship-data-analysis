@@ -1,0 +1,35 @@
+DEPENDENT VARIABLE: New Employment approvals, FY2024-FY2026
+PREDICTOR: Continuation approvals, same employer and years
+Houston metro (ZIP 770-775), NAICS 51 and 54
+
+Model 1: all employers
+  n = 1717
+  term                    coef     std err         t             p
+  intercept             1.9737      0.1320     14.95              
+  continuation          0.4144      0.0075     55.32     0.000e+00
+  R-squared = 0.6409
+
+99th percentile cutoffs: continuation 19, new employment 30
+employers dropped: 30 of 1717
+
+Model 2: excluding the top 1% on either variable
+  n = 1687
+  term                    coef     std err         t             p
+  intercept             1.4501      0.0962     15.08              
+  continuation          0.6305      0.0438     14.40     0.000e+00
+  R-squared = 0.1096
+
+============================================================
+READING IT
+Slope: 0.4144 -> 0.6305. The slope does NOT collapse; it rises.
+R-squared: 0.6409 -> 0.1096, a 83% loss of explained variance.
+
+The slope is not the story here, the fit is. Dropping 30 employers
+of 1717 destroys 83 percent of the explained variance while the slope
+itself gets steeper. That means the largest filers were not driving
+the DIRECTION of the relationship, they were supplying almost all of
+its apparent STRENGTH: a handful of points far from the means can
+make a weak relationship look tight. Among ordinary employers the
+relationship is real but weak, R-squared 0.11, which is the same
+finding the Pearson-Spearman gap reports.
+R-squared falls from 0.6409 to 0.1096.

@@ -1,0 +1,71 @@
+National Hub rows loaded: 307172  (FY 2022, 2023, 2024, 2025, 2026)
+
+ID     code  employer                        new   cont    coe  match
+------------------------------------------------------------------------------------------------
+P001   0     Citadel                         250     36    192  name:CITADEL AMERICAS SERVICES LL
+P002   0     alliantgroup                      5      0      0  name:ALLIANTGROUP LP
+P003   0     NOV                              30     66     22  name:NATIONAL OILWELL VARCO
+P005   -1    Nokia                           416    553    151  name:NOKIA OF AMERICA CORPORATION
+P007   -1    Inca Digital, Inc.                0      0      0  absent
+P008   0     SingleStore                      10      5     17  name:SINGLESTORE INC
+P009   0     FiscalNote                        4     11      2  name:FISCALNOTE HOLDINGS
+P011   -1    Valiant Solutions                 0      0      0  absent
+P012   0     Augmodo                           0      0      1  name:AUGMODO
+P013   -1    ION Group                         0      0      0  absent
+P014   -1    Render                            1      1      5  name:RENDER SERVICES
+P015   -1    Multi Media, LLC                 11      1      1  name:MULTI MEDIA LLC
+P016   -1    Engineers and Constructors I      3      2      0  name:ENGINEERS AND CONSTRUCTORS I
+P017   0     Affirm                           78    118    147  name:AFFIRM INC
+P018   0     Legacy Medical                    0      0      0  absent
+P019   0     Sumble                            1      1      1  name:SUMBLE INC
+P020   0     Vesta                             0      0      0  absent
+P021   0     Vesta                             0      0      0  absent
+P022   0     Canonical                         3      4      1  name:CANONICAL USA INC
+P023   0     Hewlett Packard Enterprise      442   1042    294  name:HEWLETT PACKARD ENTERPRISE
+P024   0     Hagerty                           0      4      4  name:HAGERTY INSURANCE AGENCY
+P026   0     Supabase                          0      0      0  absent
+P027   0     Hightouch                         0      0      5  name:CARRY TECHNOLOGIES
+P028   0     Geordie AI                        0      0      0  absent
+P029   0     Bot Auto                          9      1     14  name:BOT AUTO TX INC
+P030   -1    Kestrel Intelligence, Inc.        0      0      0  absent
+P031   -1    Microsoft                      1551   2704   1864  name:MICROSOFT CORPORATION
+P032   0     Indigo Beam Consulting            2     12      6  name:INDIGO BEAM LLC
+P033   0     UpSmith                           0      0      0  absent
+P035   0     Sembi                             0      0      0  absent
+
+Resolved to a Hub employer: 19 of 30   |   absent (zero activity): 11
+Wrote data/posting_hub_merge.csv
+
+====================================================================
+CROSS-TABULATION: posting stance x employer behaviour   (n = 30)
+====================================================================
+                            employer does NOT      employer DOES   total
+                           file new petitions file new petitions        
+posting EXCLUDES                            4                  5       9
+posting SILENT                             10                 11      21
+total                                      14                 16      30
+
+Observed agreement  po = 0.5000
+Chance agreement    pe = 0.5133
+Cohen's kappa          = -0.0274
+
+Reading: agreement between what the posting signals and what the
+employer actually does. Landis and Koch bands: <0 poor, 0-.20 slight,
+.21-.40 fair, .41-.60 moderate, .61-.80 substantial, .81-1 almost perfect.
+
+The two disagreement cells, which are the substantive findings:
+  P005   Nokia                          EXCLUDES but sponsors    new=416
+  P012   Augmodo                        SILENT but never files   new=0
+  P014   Render                         EXCLUDES but sponsors    new=1
+  P015   Multi Media, LLC               EXCLUDES but sponsors    new=11
+  P016   Engineers and Constructors Int EXCLUDES but sponsors    new=3
+  P018   Legacy Medical                 SILENT but never files   new=0
+  P020   Vesta                          SILENT but never files   new=0
+  P021   Vesta                          SILENT but never files   new=0
+  P024   Hagerty                        SILENT but never files   new=0
+  P026   Supabase                       SILENT but never files   new=0
+  P027   Hightouch                      SILENT but never files   new=0
+  P028   Geordie AI                     SILENT but never files   new=0
+  P031   Microsoft                      EXCLUDES but sponsors    new=1551
+  P033   UpSmith                        SILENT but never files   new=0
+  P035   Sembi                          SILENT but never files   new=0

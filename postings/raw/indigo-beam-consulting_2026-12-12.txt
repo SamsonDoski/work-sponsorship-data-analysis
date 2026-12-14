@@ -1,0 +1,178 @@
+URL: https://builtin.com/job/software-engineer/12253101
+CAPTURED: 2026-12-12
+SOURCE: Built In Houston, dev-engineering, entry-level filter, page 2
+EMPLOYER: Indigo Beam Consulting
+TITLE: Software Engineer
+LOCATION: Houston, TX, USA ("on-site 5 days each week")
+WORK MODE: In-Office
+EMPLOYMENT TYPE: Contract
+BUILT IN LEVEL TAG: Entry level
+
+WORK AUTHORIZATION LANGUAGE:
+(none found anywhere in the posting)
+Searched for sponsor, authoriz, citizen, visa, clearance, E-Verify.
+Zero matches.
+
+IN SAMPLE: yes
+SCREEN CODE (codebook v2): 0   [-1=excludes, 0=silent, +1=offers]
+EXCLUSION MECHANISM: none stated
+E-VERIFY: no
+
+*****************************************************************
+*** MATCHED PAIR WITH P016 (ECI). THE STRONGEST SINGLE FINDING ***
+*****************************************************************
+This posting and engineers-and-constructors-international_2026-12-12.txt
+describe THE SAME UNDERLYING JOB, advertised by two different
+consulting firms.
+
+Evidence that it is the same role:
+  - Both name the project: "Deal Entry Portal (DEP)"
+  - Both describe a global energy company trading across multiple
+    exchanges, needing trades entered into ETRM / "Enterprise Risk
+    Management" systems to make P&L current and reduce manual entry
+    delay (ECI names Shell explicitly)
+  - Both are Houston-based CONTRACT roles
+  - Both require: Python API development using OOP; distributed
+    asynchronous systems designed to avoid data conflicts; SQL and
+    Oracle; Docker, Kafka, Kubernetes, Azure/AWS, GitHub or message
+    broker technologies; DevOps and CI/CD
+  - Both carry the same unusual duty for an "entry level" role:
+    mentoring junior staff
+  - Both describe working independently within defined
+    projects/workstreams to outcomes
+
+THE DIFFERENCE, AND WHY IT IS THE POINT:
+  ECI's posting states: "Note: You must be a US Citizen or Permanent US
+    Resident to qualify for this position."    -> coded -1
+  Indigo Beam's posting states nothing at all. -> coded 0
+
+The underlying job cannot have two different work authorization
+requirements. The client's requirement is whatever it is. What differs
+is whether the intermediary WROTE IT DOWN.
+
+WHAT THIS DOES FOR THE RESEARCH QUESTION:
+The project asks how closely automated work authorization screening
+tracks employers' actual sponsorship behavior. The central worry has
+been that a code of 0 (silent) cannot distinguish "no screen" from
+"screen present but undisclosed". That worry has so far been an
+inference. This pair demonstrates it directly, inside the sample, with
+no appeal to the Hub data and no assumption about employer intent:
+here is a posting coded 0 whose underlying role is known to carry a
+citizenship bar, because the same role is coded -1 elsewhere in the
+same frame.
+It also identifies a concrete mechanism for silence that is neither of
+the two in the canonical note: the screen belongs to the CLIENT, not the
+poster, and third-party postings disclose it inconsistently. That is
+rule R4 territory (third-party recruiting) and it means R4 is not a
+minor cleanup rule but a central one.
+
+LIMITS OF THE CLAIM, state these too:
+  - The match is established by content, not by a shared requisition
+    identifier. It is strong but circumstantial.
+  - It is one pair. It shows that undisclosed screens EXIST in the
+    frame; it does not estimate how common they are.
+  - The direction is not knowable from this pair alone: it is possible
+    that Indigo Beam's contract genuinely differs, or that one firm
+    added the citizenship line out of caution rather than instruction.
+  Even with those limits, a single verified pair is enough to retire
+  the assumption that silence means no screen, which is the assumption
+  the analysis most needed to test.
+
+ACTION: flag as the headline example for Monday. One slide, two quotes
+side by side, same project name visible in both.
+
+======================================================================
+FULL VERBATIM CAPTURE FOLLOWS
+Captured via browser get_page_text on the Built In job page.
+Built In site-generated sections are marked where they begin.
+======================================================================
+
+Indigo Beam Consulting
+Jobs
+Software Engineer
+Indigo Beam Consulting
+Software Engineer
+Job Posted One Month Ago
+Posted One Month Ago
+Houston, TX, USA
+In-Office
+Entry level
+Information Technology - Software
+The Role
+Develop and support the Deal Entry Portal for timely exchange-trade capture into ETRM systems. Build Python APIs and distributed asynchronous systems, collaborate on feature delivery, resolve production issues, support CI/CD, and advise on technical application matters. The role also includes client-facing workstream leadership, solution architecture, mentoring junior staff, and contributing to practice-building activities such as proposals, events, offerings, and thought leadership.
+Summary Generated by Built In
+
+Category: Software Development / Engineering
+
+Main location: United States, Texas, Houston
+
+Employment Type: Contract
+
+Location: This position is based in Houston, Texas, on-site 5 days each week.
+
+Position Description:
+
+We are seeking a Software Engineer who blends solution architecture with a product mindset. This is someone who can lead client workstreams, shape practical architectures, and help build market facing assets that grow pipeline and credibility in Houston.
+
+This role is ideal for a high agency consultant who enjoys client facing delivery and practice building, including thought leadership, events, offerings, and proposals.
+
+Role summary
+
+Hands on software engineering role for the Deal Entry Portal, supporting timely capture of exchange trades into Enterprise Risk Management / ETRM systems and reducing manual trade entry delays.
+
+Project / business context
+
+Project: Deal Entry Portal (DEP). The client, a global energy company, trades across multiple exchanges. The portal supports timely entry of trades into ETRM systems so P&L and management information are more current and less dependent on manual entry.
+
+Requirements
+
+Key responsibilities
+
+Design and develop within defined projects/workstreams and work independently to outcomes.
+
+Build Python APIs using object oriented programming.
+
+Design distributed asynchronous systems that avoid data conflicts and operate across orchestrated environments.
+
+Collaborate with functional developers to define, develop, test and release features.
+
+Provide workarounds and bug fixes for urgent production issues and support CI/CD practices.
+
+Mentor junior staff and advise on functional/technical application issues.
+
+Key skills / experience
+
+Python OOP and API development.
+
+SQL and Oracle database technologies.
+
+Docker, Kafka, Kubernetes, Azure/AWS, GitHub and/or message broker technologies.
+
+Strong coding, testing, automation and problem solving.
+
+Distributed asynchronous systems and DevOps/CI/CD.
+
+Read Full Description
+View all jobs at Indigo Beam Consulting
+View Indigo Beam Consulting Profile
+Report Job
+
+---------- BUILT IN SITE-GENERATED SECTIONS BEGIN HERE ----------
+
+Am I A Good Fit?
+beta
+Python object-oriented programming and API development experience
+Strong coding, testing, automation, and problem-solving skills
+Experience with distributed asynchronous systems and DevOps/CI/CD
+SQL and Oracle database experience
+Experience with Docker, Kafka, Kubernetes, Azure or AWS, GitHub, and/or message broker technologies
+
+The Company
+HQ: Houston, TX
+41 Employees
+Year Founded: 2012
+What We Do
+
+Indigo Beam Consulting represents a common sense approach to solving business problems through technology. Indigo is the most fundamental yet overlooked color of the rainbow. Born out of Bluware Inc., Indigo Beam was conceived as a full-service business consulting company that deeply cares about creating technology solutions that are in harmony with environments in which they exist. We believe that for a technology solution to be sustainable, it has to be congruent with the business processes it serves, indigenously maintainable, and cognizant of the unique traits of the organization which it calls home.
+
+Indigo Beam consultants represent a wealth of experience and deep expertise in the Power and Utilities, Oil and Gas, Public Sector and Healthcare Industries. Our reference list represents over twenty five satisfied and long term relationships who are not only clients but part of the Indigo Beam Family.

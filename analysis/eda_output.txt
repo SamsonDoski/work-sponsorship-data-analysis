@@ -1,0 +1,83 @@
+====================================================================
+SCOPE AND FILTERING
+====================================================================
+Texas rows, FY2022-FY2026: 33547
+Blank employer names: 5 | blank tax IDs: 549   (the USCIS data-quality caveat, observed)
+
+Houston-metro rows (ZIP prefix 770-775): 8883
+Rows if filtering on City == HOUSTON instead: 6039 -> 2844 rows (32%) would have been lost
+
+Top cities captured:
+Petitioner City
+HOUSTON          6039
+KATY              518
+SUGAR LAND        468
+SPRING            322
+THE WOODLANDS     275
+STAFFORD          147
+MISSOURI CITY     100
+CYPRESS            81
+PEARLAND           67
+PASADENA           62
+RICHMOND           58
+CONROE             57
+
+Houston-metro rows in NAICS 51 or 54: 4339
+Distinct employers (name + tax ID), all years: 2216
+Employer-fiscal-year combinations spread across >1 row (multi-address): 220
+
+Wrote derived_houston_tech_rows.csv (4339 rows) to data/hub/
+
+====================================================================
+EDA 1 — UNIVARIATE: New Employment approvals per employer, FY2024-FY2026
+====================================================================
+Wrote derived_houston_tech_employers.csv (1717 employers) to data/hub/
+
+Employers with any FY2024-FY2026 petition activity: 1717
+  with >=1 New Employment approval: 1059 (61.7%)
+  with zero New Employment approvals: 658 (38.3%)
+NOTE: this denominator is employers that filed SOMETHING. Employers that
+      never filed do not appear in the Hub at all.
+
+Among the 1059 sponsors:
+  median 1   mean 4.28   max 287   total approvals 4533
+  exactly 1:  567 (53.5% of sponsors)
+  exactly 2:  127 (12.0% of sponsors)
+  exactly 3:   75 (7.1% of sponsors)
+  exactly 4:   51 (4.8% of sponsors)
+  exactly 5:   35 (3.3% of sponsors)
+  6 to 9:     98 (9.3%)
+  10+:       106 (10.0%)
+  top 10 employers hold 761 of 4533 approvals (16.8%)
+
+====================================================================
+EDA 2 — BIVARIATE: New Employment vs Continuation
+====================================================================
+Pearson r  = 0.801   (driven by a few very large filers)
+Spearman r = 0.041   (rank correlation: essentially none)
+
+Quadrants:
+  new only         736 (42.9%)  brings people in, nothing to maintain yet
+  both             323 (18.8%)  hires new and retains
+  continuation     342 (19.9%)  MAINTAINS A WORKFORCE, HIRES NOBODY NEW
+  neither          316 (18.4%)  activity only in other petition categories
+
+This is the empirical defense of coding on New Employment alone:
+summing the six petition columns would merge the 'retains only' group
+into the sponsor group, which is the error the research question turns on.
+
+====================================================================
+EDA 3 — TREND: Houston-metro tech employers, FY2022-FY2026
+====================================================================
+  FY  employers_with_rows  employers_sponsoring  pct_sponsoring  new_emp_approvals  new_emp_denials  continuation_approvals  denial_rate_pct
+2022                  671                   406            60.5               1402               55                     636              3.8
+2023                  780                   431            55.3               1559               59                     726              3.6
+2024                  873                   529            60.6               1837               87                     929              4.5
+2025                  856                   485            56.7               1235               76                     767              5.8
+2026                  913                   539            59.0               1461               89                    1065              5.7
+
+CAVEAT: petition volumes move with federal immigration policy, so this
+series reflects the policy environment as well as employer intent. It
+constrains over-time claims, not the within-cycle comparison.
+
+Figures written to /sessions/rcw-011sojt2tpmsmbwu4rlqgysy/mnt/Lawler/analysis
